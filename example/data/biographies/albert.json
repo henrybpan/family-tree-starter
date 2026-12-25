@@ -1,0 +1,39 @@
+{
+  "facts": [
+    {
+      "label": "Work",
+      "value": "Boat builder",
+      "sources": [
+        "harbour-book"
+      ]
+    }
+  ],
+  "intro": [
+    {
+      "text": "Albert Marlow was a boat builder in Port Ellery and the father of Peter and Ruth.",
+      "sources": [
+        "harbour-book"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "title": "Work",
+      "blocks": [
+        {
+          "text": "His first boat was registered in 1925.",
+          "sources": [
+            "harbour-book"
+          ]
+        },
+        {
+          "document": "boat",
+          "caption": "The boat of 1925"
+        }
+      ]
+    }
+  ],
+  "unknown": [
+    "Whether Walter was his father."
+  ]
+}

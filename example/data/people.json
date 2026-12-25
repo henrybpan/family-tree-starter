@@ -1,0 +1,125 @@
+[
+  {
+    "id": "albert",
+    "name": "Albert Marlow",
+    "branch": "marlow",
+    "sex": "m",
+    "dates": "1901–1970",
+    "role": "Boat builder",
+    "text": "Built fishing boats in Port Ellery.",
+    "sources": [
+      "harbour-book"
+    ]
+  },
+  {
+    "id": "ida",
+    "name": "Ida Finch",
+    "branch": "marlow",
+    "sex": "f",
+    "dates": "1905–1988"
+  },
+  {
+    "id": "jun",
+    "name": "Jun Okada",
+    "branch": "okada",
+    "sex": "m",
+    "dates": "1908–1981",
+    "text": "Ran a photography studio.",
+    "sources": [
+      "family"
+    ]
+  },
+  {
+    "id": "hana",
+    "name": "Hana Okada",
+    "branch": "okada",
+    "sex": "f",
+    "dates": "1912–1999",
+    "question": "What was her family name before marriage?"
+  },
+  {
+    "id": "peter",
+    "name": "Peter Marlow",
+    "branch": "marlow",
+    "sex": "m",
+    "dates": "1931–2010",
+    "role": "Teacher"
+  },
+  {
+    "id": "ruth",
+    "name": "Ruth Marlow",
+    "branch": "marlow",
+    "sex": "f",
+    "dates": "b. 1935"
+  },
+  {
+    "id": "emi",
+    "name": "Emi Okada",
+    "branch": "okada",
+    "sex": "f",
+    "dates": "1936–2019",
+    "other_name": "Emi-chan"
+  },
+  {
+    "id": "saul",
+    "name": "Saul Whitby",
+    "branch": "marlow",
+    "sex": "m",
+    "dates": "1930–1998"
+  },
+  {
+    "id": "clara",
+    "name": "Clara Marlow",
+    "branch": "marlow",
+    "sex": "f",
+    "dates": "b. 1962"
+  },
+  {
+    "id": "theo",
+    "name": "Theo Marlow",
+    "branch": "marlow",
+    "sex": "m",
+    "dates": "b. 1965"
+  },
+  {
+    "id": "dina",
+    "name": "Dina Whitby",
+    "branch": "marlow",
+    "sex": "f",
+    "dates": "b. 1960"
+  },
+  {
+    "id": "luis",
+    "name": "Luis Vega",
+    "branch": "okada",
+    "sex": "m",
+    "dates": "b. 1961"
+  },
+  {
+    "id": "nora",
+    "name": "Nora Vega",
+    "branch": "okada",
+    "sex": "f",
+    "dates": "b. 1992",
+    "text": "Started this archive."
+  },
+  {
+    "id": "max",
+    "name": "Max Vega",
+    "branch": "okada",
+    "sex": "m",
+    "dates": "b. 1995"
+  },
+  {
+    "id": "walter",
+    "name": "Walter Marlow",
+    "branch": "marlow",
+    "sex": "m",
+    "dates": "b. about 1875",
+    "uncertain": true,
+    "text": "Named in one harbour record. He may be Albert’s father.",
+    "sources": [
+      "harbour-book"
+    ]
+  }
+]

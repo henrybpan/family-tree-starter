@@ -1,0 +1,62 @@
+[
+  {
+    "parents": [
+      "walter"
+    ],
+    "children": [
+      "albert"
+    ],
+    "uncertain": true
+  },
+  {
+    "parents": [
+      "albert",
+      "ida"
+    ],
+    "children": [
+      "peter",
+      "ruth"
+    ],
+    "status": "Married 1929"
+  },
+  {
+    "parents": [
+      "jun",
+      "hana"
+    ],
+    "children": [
+      "emi"
+    ]
+  },
+  {
+    "parents": [
+      "peter",
+      "emi"
+    ],
+    "children": [
+      "clara",
+      "theo"
+    ],
+    "status": "Married 1959"
+  },
+  {
+    "parents": [
+      "saul",
+      "ruth"
+    ],
+    "children": [
+      "dina"
+    ],
+    "status": "Divorced"
+  },
+  {
+    "parents": [
+      "luis",
+      "clara"
+    ],
+    "children": [
+      "nora",
+      "max"
+    ]
+  }
+]

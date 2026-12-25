@@ -1,0 +1,18 @@
+{
+  "title": "My Family",
+  "about": "",
+  "start_person": "me",
+  "other_name_label": "Chinese name",
+  "branches": [
+    {
+      "id": "dad",
+      "name": "Dad’s side",
+      "color": "#ecd9d6"
+    },
+    {
+      "id": "mum",
+      "name": "Mom’s side",
+      "color": "#dbe7d7"
+    }
+  ]
+}

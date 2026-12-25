@@ -1,0 +1,18 @@
+{
+  "title": "Marlow Family",
+  "about": "An invented family that shows what every field does.",
+  "start_person": "nora",
+  "other_name_label": "Name at home",
+  "branches": [
+    {
+      "id": "marlow",
+      "name": "Marlow",
+      "color": "#ebe1d4"
+    },
+    {
+      "id": "okada",
+      "name": "Okada",
+      "color": "#d3e0e8"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+[
+  {
+    "name": "Port Ellery",
+    "region": "Cornwall, United Kingdom",
+    "lat": 50.2,
+    "lon": -5.3,
+    "from": 1901,
+    "to": 1970,
+    "text": "An invented harbour town.",
+    "people": [
+      "albert",
+      "ida"
+    ],
+    "documents": [
+      "boat"
+    ]
+  },
+  {
+    "name": "Lisbon",
+    "region": "Portugal",
+    "lat": 38.72,
+    "lon": -9.14,
+    "from": 1959,
+    "text": "Where Peter and Emi settled.",
+    "people": [
+      "peter",
+      "emi",
+      "clara"
+    ]
+  }
+]

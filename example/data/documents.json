@@ -1,0 +1,62 @@
+[
+  {
+    "id": "boat",
+    "title": "The first boat",
+    "image": "boat.svg",
+    "kind": "Drawing",
+    "date": "1925",
+    "people": [
+      "albert"
+    ],
+    "summary": "A drawing of the first boat Albert built.",
+    "credit": "Made for this example",
+    "sources": [
+      "harbour-book"
+    ],
+    "highlights": [
+      {
+        "x": 35,
+        "y": 20,
+        "width": 30,
+        "height": 50,
+        "title": "The sail",
+        "note": "Click a highlight to zoom in"
+      }
+    ]
+  },
+  {
+    "id": "wedding",
+    "title": "Peter and Emi’s wedding",
+    "image": "wedding.svg",
+    "kind": "Family photo",
+    "date": "1959",
+    "people": [
+      "peter",
+      "emi"
+    ],
+    "summary": "Numbered faces let relatives say who is who.",
+    "text": "P & E, 1959",
+    "faces": [
+      {
+        "x": 22,
+        "y": 24,
+        "width": 14,
+        "height": 18,
+        "person": "peter"
+      },
+      {
+        "x": 44,
+        "y": 26,
+        "width": 14,
+        "height": 18,
+        "person": "emi"
+      },
+      {
+        "x": 66,
+        "y": 25,
+        "width": 14,
+        "height": 18
+      }
+    ]
+  }
+]

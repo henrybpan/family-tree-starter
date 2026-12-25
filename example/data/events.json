@@ -1,0 +1,41 @@
+[
+  {
+    "date": "1925",
+    "title": "Albert launches a boat",
+    "text": "The harbour register lists it as new.",
+    "people": [
+      "albert"
+    ],
+    "place": "Port Ellery",
+    "document": "boat",
+    "icon": "ship",
+    "sources": [
+      "harbour-book"
+    ]
+  },
+  {
+    "date": "1959",
+    "title": "Peter marries Emi",
+    "text": "They met at a teachers’ college.",
+    "people": [
+      "peter",
+      "emi"
+    ],
+    "place": "Lisbon",
+    "document": "wedding",
+    "icon": "rings",
+    "sources": [
+      "family"
+    ]
+  },
+  {
+    "date": "1992",
+    "title": "Nora is born",
+    "people": [
+      "nora",
+      "clara",
+      "luis"
+    ],
+    "icon": "leaf"
+  }
+]

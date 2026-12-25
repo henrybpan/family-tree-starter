@@ -1,0 +1,28 @@
+{
+  "title": "Boats and photographs",
+  "chapters": [
+    {
+      "title": "The harbour",
+      "period": "1901–1959",
+      "blocks": [
+        {
+          "text": "Albert Marlow built boats. The register for 1925 shows his first.",
+          "sources": [
+            "harbour-book"
+          ]
+        },
+        {
+          "document": "boat",
+          "caption": "His first boat"
+        },
+        {
+          "quote": "He could hear a leak before he saw it.",
+          "by": "Clara",
+          "sources": [
+            "family"
+          ]
+        }
+      ]
+    }
+  ]
+}
